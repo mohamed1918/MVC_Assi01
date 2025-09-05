@@ -23,7 +23,7 @@ namespace MVC_Assi01
             app.UseRouting();
 
             app.MapGet("/", async context =>
-            {         
+            {
                 await context.Response.WriteAsync("Hello World!");
             });
 
